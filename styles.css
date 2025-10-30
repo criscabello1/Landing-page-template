@@ -76,12 +76,91 @@ li{
 	background: #3882f6;
 	color: #eee;
 	font-weight: 600;
-	padding: 8px 24px;
+	padding: 6px 24px;
 	border: none;
 	border-radius: 5px;
 }
 main{
+	margin-top: 16px;
 	flex: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.images-container{
+		margin: 16px;
+	width: 60%;
+	display: flex;
+	gap: 8px;
+	justify-content: center;
+}
+
+.images-container > div{
+	width: 150px;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 32px;
+}
+
+.img{
+	width: 120px;
+	height: 120px;
+	border: 2px solid #3882f6;
+	border-radius: 10px;
+}
+
+#quote-section{
+	height: 300px;
+	width: 100%	;
+	background: #E5E7Eb;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+#quote-section >div {
+	width: 40%;
+	display: flex;
+	flex-direction: column;
+	padding: 18px;
+}
+
+#quote-section > div > p {
+	align-self: end;
+}
+
+#quote{
+	font-size: 32px;
+	color: #1F2937;
+	font-style: italic;
+	font-weight: 300;
+}
+
+#call-to-action{
+	padding: 32px;
+	width: 60%;
+	border-radius: 5px;
+	color: #E5E7Eb;
+	margin: 48px 0;
+	background: #3882f6;
+	display: flex;
+	justify-content: space-around;
+}
+#call-to-action > button{
+	border: 2px solid white;
+}
+
+#call-to-action > div > h4{
+	font-size: 18px;
+}
+
+#call-to-action > div > p{
+	font-size: 14px;
+	font-weight: 400;
 }
 
 footer{
